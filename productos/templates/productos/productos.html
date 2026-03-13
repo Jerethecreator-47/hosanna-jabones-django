@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="text-center mt-5">productos</h1>
+
+<div class="row mt-4">
+
+{% for product in object_list %}
+
+<div class="col-md-4 mb-4">
+
+<div class="card shadow h-100">
+
+{% if product.imagen %}
+<img src="{{ product.imagen.url }}" class="card-img-top" style="height:250px; object-fit:cover;">
+{% endif %}
+
+<div class="card-body text-center">
+
+<h5 class="card-title">
+{{ product.nombre }}
+</h5>
+
+<p class="card-text">
+${{ product.precio }}
+</p>
+
+<a href="{% url 'product_detail' product.id %}" class="btn btn-primary">
+Ver detalle
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entorno virtual
+venv/
+env/
+
+# Base de datos
+db.sqlite3
+
+# Archivos de Django
+*.log
+staticfiles/
+
+# Media (imagenes subidas)
+media/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Migraciones compiladas
+*.pyc
